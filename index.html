@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRABHAT</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+      (function(){
+          emailjs.init({
+            publicKey: "gonEyuwgMqhP0rWU7",
+          });
+      })();
+    </script>
+
+  </head>
+  <body>
+    <nav
+      id="navbar-top"
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top"
+    >
+      <div class="container-fluid px-5">
+        <a class="navbar-brand fw-bold fs-2 d-flex align-items-center" href="#" style="color: #3f396d; font-size: 1.4rem;">
+          <span class="logo-container d-flex justify-content-center align-items-center me-2">
+            <img src="images/logo.png" alt="Logo" width="35" height="35">
+          </span>
+          PRABHAT
+        </a>
+
+        <button
+          class="nav-menu d-md-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="bi bi-menu-button-fill"></i>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav gap-4" style="font-size: 1.2rem">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#service">Service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonial">Testimonials</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="home pt-5 pb-5" id="home">
+      <div class="container">
+        <div class="row justify-content-evenly align-items-center">
+          <div class="col-10 col-md-6 text-center text-md-start" data-aos="slide-right">
+            <h2 style="color: #3f396d">
+              Hello! I Am <br /><span class="c-orange">Prabhat Kumar Gupta</span>
+            </h2>
+            <p class="text-muted">
+              Passionate about Artificial Intelligence and Machine Learning, with hands-on experience in AI projects and backend development. Proficient in Python, C, and R. familiar with web development technologies. Eager to apply theoretical knowledge to real-world AI solutions and contribute to innovative projects as a fresher, while continuously learning and growing in the field of AI.
+            </p>
+            <a href="#contact" class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
+              Hire Me
+            </a>
+          </div>
+          <div class="col-10 col-md-4 d-none d-md-block">
+            <img src="images/banner-01.webp" class="img-fluid" alt="" />
+          </div>  
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section pt-5" id="education" style="background: linear-gradient(135deg, #f9f9f9, #ffffff);">
+      <div class="container">
+
+        <div class="heading text-center mb-5" data-aos="fade-up">
+          <small>My Education</small>
+          <h3 style="color: #333;">My Academic Journey</h3>
+        </div>
+
+        <!-- Schooling & Diploma -->
+        <div class="edu-row d-flex flex-column flex-md-row align-items-center mb-5" data-aos="fade-right" data-aos-delay="200">
+          <div class="edu-content col-md-6 p-3">
+            <h2 class="h4 fw-bold">Schooling & +2 Science</h2>
+            <h4 class="text-muted mb-2"><strong>Trijuddha Mahabir Prasad Raghubir Ram Technical Secondary School</strong></h4>
+            <p class="text-muted mb-1">Birgunj, Birta-4 Nepal – 44300</p>
+            <small class="fs-6 text-muted">+2 Science</small>
+            <p class="mt-3 text-muted">
+              Completed my schooling in the Science stream with a strong academic foundation.  
+              Actively participated in co-curricular activities that enhanced teamwork and leadership.  
+              Developed analytical thinking and problem-solving skills during early academic years.
+            </p>
+          </div>
+          <div class="edu-image col-md-6 text-center">
+            <img src="images/Trijuddha.png" class="img-fluid rounded shadow" alt="Trijuddha School Diploma">
+          </div>
+        </div>
+
+        <!-- B.Tech -->
+        <div class="edu-row d-flex flex-column flex-md-row align-items-center mb-5" data-aos="fade-left" data-aos-delay="400">
+          <div class="edu-image col-md-6 text-center order-md-1 order-2">
+            <img src="images/kpriet.png" class="img-fluid rounded shadow" alt="KPR Institute">
+          </div>
+          <div class="edu-content col-md-6 p-3 order-md-2 order-1">
+            <h2 class="h4 fw-bold">Bachelor's Degree</h2>
+            <h4 class="text-muted mb-2">
+              <a href="https://www.kpriet.ac.in/" target="_blank" style="text-decoration: none; color: inherit;">
+                <strong>KPR Institute of Engineering and Technology</strong>
+              </a>
+            </h4>
+            <p class="text-muted mb-1">Coimbatore, Tamil Nadu, India 641407</p>
+            <small class="fs-6 text-muted">B.Tech in Artificial Intelligence & Data Science<br>Final Year (7th Semester)</small>
+            <p class="mt-3 text-muted">
+              Focused on Artificial Intelligence and Computer Science with a strong academic foundation.  
+              Gained expertise in Python, Data Science, Machine Learning and Agentic AI.  
+              Worked on innovative projects in AI, Computer Vision, and Web Development.  
+              Enhanced creativity, analytical thinking, and problem-solving skills. 
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="expertise mt-5" id="service">
+      <div class="container">
+        <div class="heading text-center">
+          <small>My Expertise</small>
+          <h3>
+            Provide Wide Range of <br />
+            Digital Services
+          </h3>
+        </div>
+
+        <div class="row justify-content-evenly mt-5">
+          <div class="col-10 col-md-4 mb-4" data-aos="fade-up">
+            <div class="service-card text-center">
+              <div class="img">
+                <img
+                  src="images/service-icon1.png"
+                  class="w-25 img-fluid"
+                  alt="AI Developer Icon"
+                />
+              </div>
+              <div class="content mt-3">
+                <h4>AI Development</h4>
+                <p class="text-muted">
+                  AI Development skilled in Machine Learning and Deep Learning, with expertise in developing innovative AI solutions using Python, NLP, OpenCV and OpenAI.
+                </p>
+                <a href="#ai" class="link">Read More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-md-4 mb-4" data-aos="fade-up">
+            <div class="service-card text-center">
+              <div class="img">
+                <img
+                  src="images/service-icon2.png"
+                  class="w-25 img-fluid"
+                  alt="Web Development Icon"
+                />
+              </div>
+              <div class="content mt-3">
+                <h4>Web Development</h4>
+                <p class="text-muted">
+                  Versatile in Web Development with hands-on experience in HTML, CSS, JavaScript, and backend systems, focused on delivering dynamic web solutions.
+                </p>
+                <a href="#web" class="link">Read More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-md-4 mb-4" data-aos="fade-up">
+            <div class="service-card text-center">
+              <div class="img">
+                <img
+                  src="images/service-icon3.png"
+                  class="w-25 img-fluid"
+                  alt="Backend Developer Icon"
+                />
+              </div>
+              <div class="content mt-3">
+                <h4>Software Development</h4>
+                <p class="text-muted">
+                  Proficient in software development with strong expertise in algorithms, data structures, and logical programming for building optimized applications.
+                </p>
+                <a href="#backend" class="link">Read More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skill mt-5 py-5" id="about">
+      <div class="container">
+        <div class="row justify-content-evenly">
+
+          <!-- Skill Progress Circles -->
+          <div class="col-10 col-md-5 skill-with-progress" data-aos="slide-right">
+            <div class="row justify-content-evenly">
+              <div class="col-10 col-md-6">
+                <div class="progress-card ms-3 ms-md-0">
+                  <div class="circular-progress html-css">
+                    <span class="progress-value html-progress">0%</span>
+                  </div>
+                  <span class="text">Python</span>
+                </div>
+              </div>
+              <div class="col-10 col-md-6 mt-4 mt-md-0">
+                <div class="progress-card ms-3 ms-md-0">
+                  <div class="circular-progress javascript">
+                    <span class="progress-value javascript-progress">0%</span>
+                  </div>
+                  <span class="text">ML, DL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="row justify-content-evenly mt-4">
+              <div class="col-10 col-md-6">
+                <div class="progress-card ms-3 ms-md-0">
+                  <div class="circular-progress php">
+                    <span class="progress-value php-progress">0%</span>
+                  </div>
+                  <span class="text">MongoDB, SQL</span>
+                </div>
+              </div>
+              <div class="col-10 col-md-6 mt-4 mt-md-0">
+                <div class="progress-card ms-3 ms-md-0">
+                  <div class="circular-progress reactjs">
+                    <span class="progress-value reactjs-progress">0%</span>
+                  </div>
+                  <span class="text">NodeJS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Details -->
+          <div class="col-10 col-md-5 skill-detail" data-aos="slide-left">
+            <div class="heading mt-5 mt-md-3">
+              <small>My Skills</small>
+              <h3>Beautiful & Unique Digital Experiences</h3>
+              <p class="text-muted">
+                Proficient in Python, C, Java, and R, with expertise in web development and AI tools like OpenCV, NumPy, and LangChain for building advanced applications.
+              </p>
+              <p class="text-muted">
+                Exceled in problem-solving, leadership, and teamwork, and communicate effectively in English, Nepali, Hindi, and Bhojpuri.
+              </p>
+              <a
+                href="images/RESUME_PRABHAT_KUMAR_GUPTA.pdf"
+                target="_blank"
+                class="c-btn h-btn mt-3 py-3 px-5 rounded-pill text-white text-decoration-none"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="heading text-center pt-5">
+          <small>Creative Work</small>
+          <h3>Check My Portfolio</h3>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="myBtnContainer" class="text-center mt-4">
+          <button class="filter-item" data-filter="all">All</button>
+          <button class="filter-item" data-filter="webapp">Web App Projects</button>
+          <button class="filter-item" data-filter="aiproject">AI Projects</button>
+        </div>
+
+        <!-- Portfolio Items -->
+        <div class="portfolio-body mt-5">
+
+          <!-- Web App Project 1 -->
+          <div class="row project-row all webapp align-items-center mb-5" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/amazonreplica.png" class="img-fluid project-img" alt="Amazon Replica">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Amazon Replica</h4>
+              <span class="badge bg-secondary">HTML, CSS & JS</span>
+              <span class="badge bg-secondary mb-2">WebApp</span>
+              <p class="text-muted">A fully functional front-end clone of Amazon built with HTML, CSS, and JavaScript. It replicates key design elements and UI components, showcasing responsive layouts and e-commerce styling.</p>
+              <a href="https://github.com/gprabhat65/Amazon-Replica-using-HTML-CSS" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- Web App Project 2 -->
+          <div class="row project-row all webapp align-items-center mb-5 flex-md-row-reverse" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/myportfolio.png" class="img-fluid project-img" alt="Portfolio">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>My Portfolio</h4>
+              <span class="badge bg-secondary">HTML, CSS, JS, EmailJS</span>
+              <span class="badge bg-secondary mb-2">WebApp</span>
+              <p class="text-muted">A personal portfolio website highlighting projects, skills, and experience. Designed with a clean UI, responsive layout, and integrated EmailJS for seamless contact form handling.</p>
+              <a href="https://www.prabhatkumargupta.com.np/" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 1 -->
+          <div class="row project-row all aiproject align-items-center mb-5" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/croprecommendation.png" class="img-fluid project-img" alt="Crop Recommendation">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Crop Recommendation System</h4>
+              <span class="badge bg-secondary">ML, Pipeline & Frontend</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">An AI-based solution that recommends the best crops to grow based on soil nutrients, temperature, and rainfall. Implements ML pipelines with an integrated web interface.</p>
+              <a href="https://github.com/gprabhat65/Crop-Recommendation-System" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 2 -->
+          <div class="row project-row all aiproject align-items-center mb-5 flex-md-row-reverse" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/medicalassist.png" class="img-fluid project-img" alt="Medical Assistant">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Medical Assistant</h4>
+              <span class="badge bg-secondary">AI, OpenAI, Streamlit</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">An AI-powered medical query assistant using OpenAI and Streamlit. It helps users get preliminary health-related information while showcasing conversational AI integration.</p>
+              <a href="https://github.com/gprabhat65/Medical-Assistant" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 3 -->
+          <div class="row project-row all aiproject align-items-center mb-5" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/driving.png" class="img-fluid project-img" alt="SmartVision">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>SmartVision DistanceDetector</h4>
+              <span class="badge bg-secondary">OpenCV, Yolo</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">A computer vision project leveraging OpenCV and YOLO for object detection and distance measurement. Designed for real-time monitoring and smart vision applications.</p>
+              <a href="https://github.com/gprabhat65/SmartVision-DistanceDetector" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 4 -->
+          <div class="row project-row all aiproject align-items-center mb-5 flex-md-row-reverse" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/flightinfo.webp" class="img-fluid project-img" alt="FlightInfo">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>FlightInfo Fetcher</h4>
+              <span class="badge bg-secondary">Agentic AI, OpenAI</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">An AI agent that retrieves live flight information by combining APIs with LLM capabilities. Automates travel data fetching for faster and accurate updates.</p>
+              <a href="https://github.com/gprabhat65/FlightInfoFetcher" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- Web App Project 3 -->
+          <div class="row project-row all webapp align-items-center mb-5" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/weatherapp.png" class="img-fluid project-img" alt="Weather App">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Weather App</h4>
+              <span class="badge bg-secondary">HTML, CSS, JS, API</span>
+              <span class="badge bg-secondary mb-2">WebApp</span>
+              <p class="text-muted">A weather forecasting web application that fetches real-time weather data using open APIs. Built with HTML, CSS, and JavaScript, it delivers a sleek interface and location-based results.</p>
+              <a href="https://github.com/gprabhat65/Weather-App" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 5 -->
+          <div class="row project-row all aiproject align-items-center mb-5 flex-md-row-reverse" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/holocontrol.png" class="img-fluid project-img" alt="Holo Control">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Holo Control System</h4>
+              <span class="badge bg-secondary">Agentic AI, OpenAI</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">A gesture-based AI control system enabling immersive human-computer interaction. Built with agentic AI, it allows users to perform actions using hand gestures.</p>
+              <a href="https://github.com/gprabhat65/HoloControl-Gesture-Control-System" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+          <!-- AI Project 6 -->
+          <div class="row project-row all aiproject align-items-center mb-5" data-aos="fade-up">
+            <div class="col-md-6">
+              <img src="images/texttoimage.png" class="img-fluid project-img" alt="Text to Image">
+            </div>
+            <div class="col-md-6 project-content">
+              <h4>Text to Image Diffuser</h4>
+              <span class="badge bg-secondary">AI, GoogleAPI</span>
+              <span class="badge bg-secondary mb-2">AI Project</span>
+              <p class="text-muted">A generative AI project that converts text prompts into realistic images using Diffusers and Google APIs. Demonstrates the power of transformer-based models in creativity.</p>
+              <a href="https://github.com/gprabhat65/Text-to-Image-using-Diffusers-Transformers" target="_blank" rel="noopener noreferrer" class="read-more-btn link">Read More</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="testimonial mt-5 pt-5" id="testimonial">
+      <div class="container testimonial-container">
+        <div class="row justify-content-evenly">
+          <div class="col-md-4 col-10" data-aos="slide-right">
+            <img src="images/tastimonials-img.png" class="img-fluid" alt="" />
+          </div>
+          <div class="col-md-6 col-10 mt-5" data-aos="slide-left">
+            <div class="heading">
+              <small>Testimonials</small>
+              <h3>Happy Clients Feedback</h3>
+              <div
+                id="carouselExampleControls"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <div class="row">
+                      <div class="col-2 text-center">
+                        <i class="bi bi-quote"></i>
+                      </div>
+                      <div class="col-10">
+                        <p class="text-muted">
+                          Outstanding work! You exceeded our expectations with your technical skills and timely delivery. We're thrilled with the results and eager to collaborate again....
+                        </p>
+                        <h4>Sulav Shrestha</h4>
+                        <small class="fs-6 text-muted">AI Developer of Company</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                      <div class="col-2 text-center">
+                        <i class="bi bi-quote"></i>
+                      </div>
+                      <div class="col-10">
+                        <p class="text-muted">
+                          Great job! Your professionalism and expertise made the project a success. Everything was delivered on time and to a high standard....
+                        </p>
+                        <h4>Bibek Chaudhary</h4>
+                        <small class="fs-6 text-muted">Intern of Company</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                      <div class="col-2 text-center">
+                        <i class="bi bi-quote"></i>
+                      </div>
+                      <div class="col-10">
+                        <p class="text-muted">
+                          Excellent service! Your attention to detail and clear communication were impressive. We're very happy with the outcome and look forward to more projects together...
+                        </p>
+                        <h4>Kumar Chaudhary</h4>
+                        <small class="fs-6 text-muted">Employee of Company</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="nextprev-btn rounded-pill prev-btn"
+                  type="button"
+                  data-bs-target="#carouselExampleControls"
+                  data-bs-slide="prev"
+                >
+                  <i class="bi bi-arrow-left-circle-fill prev"></i>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="nextprev-btn rounded-pill next-btn"
+                  type="button"
+                  data-bs-target="#carouselExampleControls"
+                  data-bs-slide="next"
+                >
+                  <i class="bi bi-arrow-right-circle-fill next"></i>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="blog mt-5 pb-5" id="blog">
+      <div class="container blog-container">
+        <div class="heading text-center pt-5">
+          <small>Latest News</small>
+          <h3>Blog & Articles</h3>
+        </div>
+
+        <div class="row justify-content-evenly px-4 mt-4" data-aos="fade-up">
+          <div class="blogpost col-md-4 col-10 mt-2 mt-md-0 game all">
+            <div class="card">
+              <img
+                src="images/2048game.png"
+                class="card-img-top rounded-4"
+                alt="..."
+              />
+              <div class="card-body px-4">
+                <small>By Prabhat Kumar Gupta</small>
+                <span class="ms-3">Jan 24,2023</span>
+                <h4 class="card-title">
+                  <a href="">Game 2048</a>
+                </h4>
+                <p class="text-muted">
+                  Enjoy a classic game of 2048! Challenge yourself or a friend in this simple yet addictive game that tests your strategic thinking
+                </p>
+                <a href="#" class="read-more-btn link" data-bs-toggle="modal" data-bs-target="#exampleModal1">Read More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="blogpost col-md-4 col-10 mt-5 mt-md-0 website all">
+            <div class="card">
+              <img
+                src="images/currency-converter.png"
+                class="card-img-top rounded-4"
+                alt="..."
+              />
+              <div class="card-body px-4">
+                <small>By Prabhat Kumar Gupta</small>
+                <span class="ms-3">Feb 16,2023</span>
+                <h4 class="card-title">
+                  <a href="">Currency Converter</a>
+                </h4>
+                <p class="text-muted">
+                  Stay up-to-date with the latest exchange rates! Our easy-to-use currency converter between multiple currencies with real-time accuracy.
+                </p>
+                <a href="#" class="read-more-btn link" data-bs-toggle="modal" data-bs-target="#exampleModal2">Read More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="blogpost col-md-4 col-10 mt-5 mt-md-0 webapp all">
+            <div class="card">
+              <img
+                src="images/dictionary.png"
+                class="card-img-top rounded-4"
+                alt="..."
+              />
+              <div class="card-body px-4">
+                <small>By Prabhat Kumar Gupta</small>
+                <span class="ms-3">Mar 28,2023</span>
+                <h4 class="card-title">
+                  <a href="">English Dictionary</a>
+                </h4>
+                <p class="text-muted">
+                  Enhance your vocabulary and language skills! Explore our English dictionary blog for word meanings, and tips on improving your English proficiency.
+                </p>
+                <a href="#" class="read-more-btn link" data-bs-toggle="modal" data-bs-target="#exampleModal3">Read More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    
+    <section class="contact py-5" id="contact">
+      <div class="container contact-container">
+        <div class="heading text-center">
+          <small>Get in Touch</small>
+          <h3>Any Questions? Feel Free to Contact</h3>
+        </div>
+
+        <div class="row justify-content-evenly mt-5">
+          <div class="col-md-5 col-10 contact-details" data-aos="slide-right">
+            <div class="row justify-content-evenly">
+              <div class="col-1">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div class="col-11">
+                <p>BH 319, Bharathi Hostel, KPR College, Coimbatore, TN India 641407</p>
+              </div>
+            </div>
+            <div class="row justify-content-evenly">
+              <div class="col-1">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div class="col-11">
+                <p>+91 9279011200</p>
+              </div>
+            </div>
+            <div class="row justify-content-evenly">
+              <div class="col-1">
+                <i class="bi bi-send-fill"></i>
+              </div>
+              <div class="col-11">
+                <p>gprabhat65@gmail.com</p>
+              </div>
+            </div>
+            <div class="row justify-content-evenly">
+              <div class="col-1">
+                <i class="bi bi-house-fill"></i>
+              </div>
+              <div class="col-11">
+                <p>RM Prasauni-2, Bara, Madhesh Pradesh, Nepal 44400</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-5 col-10 mt-3 mt-md-0" data-aos="slide-left">
+            <div class="contact-form">
+              <form id="contactForm" onsubmit="sendMail(event)">
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Name" name="name" required />
+                </div>
+                <div class="mb-3">
+                  <input type="email" class="form-control" placeholder="E-mail" name="email" required />
+                </div>
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Mobile No." name="mobile" />
+                </div>
+                <div class="mb-3">
+                  <textarea class="form-control" placeholder="Message" rows="5" name="message" required></textarea>
+                </div>
+                <button type="submit" class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">Submit</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <button
+      type="button"
+      class="btn btn-floating btn-lg rounded-pill"
+      id="btn-back-to-top"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer-section text-center text-muted py-4">
+      <div class="container footer-container">
+        <h3 class="text-white pt-4" data-aos="fade-up">Portfolio</h3>
+
+        <div class="link-group mt-5" data-aos="fade-up">
+          <a href="#home">Home</a>
+          <div class="vr"></div>
+          <a href="#education">Education</a>
+          <div class="vr"></div>
+          <a href="#about">About</a>
+          <div class="vr"></div>
+          <a href="#service">Service</a>
+          <div class="vr"></div>
+          <a href="#portfolio">Portfolio</a>
+          <div class="vr"></div>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="social-links mt-5" data-aos="fade-up">
+          <a href="https://www.linkedin.com/in/prabhat-kumar-gupta-2b5367257/" 
+            target="_blank" class="rounded-pill linkedin">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100007279728430" 
+            target="_blank" class="rounded-pill facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/yourusername/" 
+            target="_blank" class="rounded-pill instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://github.com/gprabhat65" 
+            target="_blank" class="rounded-pill github">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="https://leetcode.com/u/gprabhat65/" 
+            target="_blank" class="rounded-pill leetcode">
+            <!-- LeetCode SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.08 2.16c-.41 0-.82.16-1.12.46L2.62 11.06c-.3.3-.46.71-.46 1.12 0 .41.16.82.46 1.12l8.34 8.34c.3.3.71.46 1.12.46.41 0 .82-.16 1.12-.46l1.38-1.38a1.58 1.58 0 0 0 0-2.24L9.82 12l4.72-4.72a1.58 1.58 0 0 0 0-2.24l-1.38-1.38c-.3-.3-.71-.46-1.12-.46z"/>
+            </svg>
+          </a>
+
+          <a href="https://www.hackerrank.com/profile/gprabhat65" 
+            target="_blank" class="rounded-pill hackerrank">
+            <!-- HackerRank SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 512 512" fill="currentColor">
+              <path d="M477.5 128.9l-192-110.9c-18.6-10.7-41.5-10.7-60.1 0l-192 110.9c-18.6 10.7-30 30.5-30 51.8v221.6c0 21.3 11.4 41.1 30 51.8l192 110.9c18.6 10.7 41.5 10.7 60.1 0l192-110.9c18.6-10.7 30-30.5 30-51.8v-221.6c0-21.3-11.4-41.1-30-51.8zm-149.5 246.2h-44.2v-85.7h-55.6v85.7h-44.2v-238.2h44.2v100h55.6v-100h44.2v238.2z"/>
+            </svg>
+          </a>
+        </div>      
+
+        <hr class="text-muted my-4" />
+
+        <p>Copyright 2022 Portfolio | All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        offset: 50,
+      });
+    </script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
